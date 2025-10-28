@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Next.js + Tailwind CSS Template
+
+This repository is set up as a reusable starting point for new Next.js projects. It ships with:
+
+- Next.js 16 (App Router) and React 19
+- Tailwind CSS 4 configured with the new `@tailwindcss/postcss` plugin
+- TypeScript, ESLint 9, and Prettier with the Tailwind plugin
+- Turbopack config prepped for monorepo-friendly roots
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+   ```bash
+   pnpm install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Start the development server:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+   ```bash
+    pnpm dev
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   Then visit [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+3. Run linting or production builds when needed:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   pnpm lint
+   pnpm build
+   pnpm start
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Using This Repo as a Template
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push this repository to GitHub.
+2. In the GitHub UI, go to **Settings → Template repository** and enable the checkbox.
+3. (Optional) Adjust the default branch and add topic tags like `template`, `nextjs`, or `tailwind`.
+4. When you need a fresh project, click **Use this template** on GitHub and create a new repo.
 
-## Deploy on Vercel
+### Post-Clone Checklist
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Update `package.json` (`name`, `description`, `repository`, etc.).
+- Replace the example content in `app/page.tsx` and `app/globals.css`.
+- If you need a custom Tailwind config, extend `tailwind.config.ts` or add additional layers to `app/globals.css`.
+- Configure environment variables in `.env.local` if your project needs them.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+
+Deploy using your preferred provider (Vercel works out of the box). For Vercel, simply link the repo and select the appropriate branch; the default build command (`pnpm build`) and output directory (`.next`) are already compatible.
+
+## Helpful Links
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS 4 Upgrade Guide](https://tailwindcss.com/docs/upgrade-guide)
+- [TypeScript Handbooks](https://www.typescriptlang.org/docs/)
